@@ -53,7 +53,7 @@
                 android:layout_width="0dp"
                 android:layout_height="match_parent"
                 android:layout_weight="1"
-                android:background="@android:color/darker_gray"
+                android:background="@drawable/button_selector"
                 android:contentDescription="@string/desc_facilities"
                 android:padding="@dimen/button_padding"
                 android:scaleType="fitCenter"
@@ -64,7 +64,7 @@
                 android:layout_width="0dp"
                 android:layout_height="match_parent"
                 android:layout_weight="1"
-                android:background="@android:color/darker_gray"
+                android:background="@drawable/button_selector"
                 android:contentDescription="@string/desc_events"
                 android:padding="@dimen/button_padding"
                 android:scaleType="fitCenter"
@@ -82,7 +82,7 @@
                 android:layout_width="0dp"
                 android:layout_height="match_parent"
                 android:layout_weight="1"
-                android:background="@android:color/darker_gray"
+                android:background="@drawable/button_selector"
                 android:contentDescription="@string/desc_clubs"
                 android:padding="@dimen/button_padding"
                 android:scaleType="fitCenter"
@@ -93,7 +93,7 @@
                 android:layout_width="0dp"
                 android:layout_height="match_parent"
                 android:layout_weight="1"
-                android:background="@android:color/darker_gray"
+                android:background="@drawable/button_selector"
                 android:contentDescription="@string/desc_support"
                 android:padding="@dimen/button_padding"
                 android:scaleType="fitCenter"
@@ -102,3 +102,4 @@
     </LinearLayout>
 
 </LinearLayout>
+
