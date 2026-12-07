@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">AssignmentOne</string>
+
+    <!-- Home screen -->
+    <string name="welcome_title">Welcome to CampusLife - Your Pocket Guide to University of Waikato</string>
+    <string name="desc_facilities">Facilities</string>
+    <string name="desc_events">Events</string>
+    <string name="desc_clubs">Clubs</string>
+    <string name="desc_support">Support</string>
 </resources>
