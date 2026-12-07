@@ -3,4 +3,5 @@
     <!-- Shared spacing values, referenced by the layouts instead of hard coded dp sizes -->
     <dimen name="screen_margin">8dp</dimen>
     <dimen name="button_padding">12dp</dimen>
+    <dimen name="content_padding">16dp</dimen>
 </resources>

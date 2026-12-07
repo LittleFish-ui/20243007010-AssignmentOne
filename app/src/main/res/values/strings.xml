@@ -8,4 +8,8 @@
     <string name="desc_events">Events</string>
     <string name="desc_clubs">Clubs</string>
     <string name="desc_support">Support</string>
+
+    <!-- Detail screen -->
+    <string name="detail_placeholder_title">This is a title</string>
+    <string name="detail_placeholder_content">This is content</string>
 </resources>
