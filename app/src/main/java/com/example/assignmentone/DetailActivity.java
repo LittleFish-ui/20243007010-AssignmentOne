@@ -25,7 +25,7 @@ public class DetailActivity extends AppCompatActivity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        setContentView(R.layout.activity_detail);
+        setContentView(R.layout.detail_activity);
 
         // Index of the category that was tapped on the home screen (0 = Facilities ... 3 = Support).
         int index = getIntent().getIntExtra(EXTRA_INDEX, 0);
@@ -47,3 +47,4 @@ public class DetailActivity extends AppCompatActivity {
         iconView.setImageResource(imageResId);
     }
 }
+
