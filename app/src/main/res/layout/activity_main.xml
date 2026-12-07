@@ -50,6 +50,7 @@
 
             <ImageButton
                 android:id="@+id/btnFacilities"
+            android:onClick="onFacilitiesClick"
                 android:layout_width="0dp"
                 android:layout_height="match_parent"
                 android:layout_weight="1"
@@ -61,6 +62,7 @@
 
             <ImageButton
                 android:id="@+id/btnEvents"
+            android:onClick="onEventsClick"
                 android:layout_width="0dp"
                 android:layout_height="match_parent"
                 android:layout_weight="1"
@@ -79,6 +81,7 @@
 
             <ImageButton
                 android:id="@+id/btnClubs"
+            android:onClick="onClubsClick"
                 android:layout_width="0dp"
                 android:layout_height="match_parent"
                 android:layout_weight="1"
@@ -90,6 +93,7 @@
 
             <ImageButton
                 android:id="@+id/btnSupport"
+            android:onClick="onSupportClick"
                 android:layout_width="0dp"
                 android:layout_height="match_parent"
                 android:layout_weight="1"
@@ -102,4 +106,5 @@
     </LinearLayout>
 
 </LinearLayout>
+
 
